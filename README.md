@@ -73,6 +73,8 @@ Factory devices ship with the stock firmware, so the **first** flash must be ove
 Open the device IP → **Firmware Update (OTA)** at the bottom → upload `firmware.bin`.
 On failure the device keeps the current firmware.
 
+_Optional:_ configure a static IP for the device on your router, so it won’t be reassigned after restarts.
+
 ## Building
 
 CI (`.github/workflows/release.yml`) builds `firmware.bin` on any `X.Y.Z` tag push and
